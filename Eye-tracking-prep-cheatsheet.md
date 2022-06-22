@@ -1,15 +1,15 @@
 ## Before the participant arrives
 
 * Turn on app and test it
-* ssh neis@cs-u-grace.cs.umn.edu
-* cd reader_engagement_app
-* docker-compose up
-* sudo ufw allow http
-* sudo ufw delete allow http
+   * `ssh neis@cs-u-grace.cs.umn.edu`
+   * `cd reader_engagement_app`
+   * `docker-compose up -d`
+   * `sudo ufw allow http`
+   * `sudo ufw delete allow http`
 * Start Track on Windows PC and test calibration
 * Open consent forms
-   * https://redcap.ahc.umn.edu/surveys/?s=9YREWFRMLHHRTPKT
-   * https://redcap.ahc.umn.edu/surveys/?s=JMCCEEMCPXHTD9P4
+   * [1](https://redcap.ahc.umn.edu/surveys/?s=9YREWFRMLHHRTPKT)
+   * [2](https://redcap.ahc.umn.edu/surveys/?s=JMCCEEMCPXHTD9P4)
 * Open WebLink 
 * Check that the 16 mm lens is in place and the connection to EyeLink is working. Do an initial lens focus on self
 * Make sure monitor dimensions are set
