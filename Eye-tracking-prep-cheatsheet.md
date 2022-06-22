@@ -28,13 +28,13 @@
 * Help: F1
 * Change to Manual accept on calibration (if calibration is failing for one point): Y
 
-Troubleshooting
+## Troubleshooting
 
-Check lens focus
-Change illuminator strength
-Check viewing angle
-Adjust seat height or monitor height
-Adjust angle of eye tracker
+* Check lens focus
+* Change illuminator strength
+* Check viewing angle
+* Adjust seat height or monitor height
+* Adjust angle of eye tracker
 
 ## Help
 
